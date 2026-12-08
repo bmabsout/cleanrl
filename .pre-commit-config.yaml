@@ -25,7 +25,7 @@ repos:
     hooks:
       - id: codespell
         args:
-          - --ignore-words-list=nd,reacher,thist,ths,magent,ba,Meger
+          - --ignore-words-list=nd,reacher,thist,ths,magent,ba,Meger,bu
           - --skip=docs/css/termynal.css,docs/js/termynal.js,docs/get-started/CleanRL_Huggingface_Integration_Demo.ipynb
   - repo: https://github.com/astral-sh/uv-pre-commit
     rev: 0.7.19
